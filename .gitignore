@@ -1,0 +1,38 @@
+# Personal settings
+paths_local.do
+
+# Data and results stay in the data folder, never in the repository
+*.dta
+*.csv
+*.xls
+*.xlsx
+*.xlsm
+*.sav
+*.sas7bdat
+*.dat
+*.raw
+*.rds
+*.parquet
+*.ster
+*.zip
+*.rar
+*.7z
+*.gph
+*.png
+*.pdf
+*.docx
+*.pptx
+*.smcl
+*.log
+
+# Programs, caches, and temporary files
+*.exe
+__pycache__/
+*.pyc
+*.stswp
+~$*
+Thumbs.db
+desktop.ini
+.DS_Store
+.vs/
+.vscode/
