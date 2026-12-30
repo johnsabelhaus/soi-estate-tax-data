@@ -2,8 +2,6 @@
 
 Programs that read IRS Statistics of Income (SOI) estate tax tables and combine them into one benchmark file, `merged_estate_tax_data.dta`, for the SCF tax models.
 
-**Status: draft, not yet run in Stata.** Four repositories share one data folder: `soi-income-tax-data`, `soi-estate-tax-data`, `scf-data`, and `tax-models`. They pass results to each other only through files in that folder.
-
 | Folder | Contents |
 |---|---|
 | `programs/` | Programs |
