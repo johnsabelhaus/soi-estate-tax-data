@@ -1,5 +1,7 @@
 /******************************************************************************
 This program plots the proportion of SOI estate that take the spousal deduction.
+
+This is a test
 ******************************************************************************/
 
 use $soiesttaxdatapath/merged_estate_tax_data, clear
